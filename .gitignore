@@ -1,1 +1,39 @@
+# macOS
+.DS_Store
+
+# build outputs
+target/
+**/target/
+
+# Eclipse / IDE
+.classpath
+.project
+.settings/
+
+# firebase keys
+keys/
+**/*firebase-adminsdk*.json
+**/*firebase*.json
+
 /.metadata/
+
+target/
+
+# node / react
+node_modules/
+dist/
+build/
+.vite/
+
+# environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# logs
+logs/
+*.log
+
+# OS
+Thumbs.db

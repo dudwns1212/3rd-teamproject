@@ -62,8 +62,8 @@ author_name varchar(50) default null,
 cm_content text default null,
 cm_time timestamp default current_timestamp,
 primary key(cm_id),
-foreign key(po_id) references post(post_id),
-foreign key(user_id) references users(user_id)
+foreign key(po_id) references post(post_id) on delete cascade,
+foreign key(user_id) references users(user_id) on delete cascade
 );
 insert into users(user_email, user_password, user_name, user_tel, user_birth, user_gender) values ('1@1.com','1','1','1','1','1');
 insert into users(user_email, user_password, user_name, user_tel, user_birth, user_gender) values ('2@1.com','2','2','2','2','2');
